@@ -4,6 +4,11 @@ default_permissions = "dev"
 model = "gpt-5.6-sol"
 model_reasoning_effort = "medium"
 project_doc_fallback_filenames = ["CLAUDE.md"]
+allow_login_shell = true
+
+[shell_environment_policy]
+inherit = "all"
+experimental_use_profile = true
 
 [permissions.dev]
 description = "Workspace editing with isolated filesystem access."
